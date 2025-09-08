@@ -21,6 +21,14 @@ const projects = [
     demoUrl: '#',
   },
   {
+    title: 'AnonMssg',
+    category: 'web',
+    image: '/Screenshot 2025-09-08 130406.jpg',
+    overview: 'Send and receive anonymous messages safely. Connect with others through honest, anonymous communication. Share your thoughts, receive feedback, and build meaningful connections without judgment.',
+    technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Netlify'],
+    demoUrl: 'https://anonmssg.netlify.app/',
+  },
+  {
     title: 'Mobile Shop App',
     category: 'mobile',
     image: '/placeholder.svg',
