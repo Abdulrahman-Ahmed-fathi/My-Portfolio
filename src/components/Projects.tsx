@@ -36,7 +36,7 @@ const projects = [
     technologies: ['Java', 'Postman', 'Swagger', 'CI/CD'],
     demoUrl: '#',
   },
-  // Add more projects as needed, each with a category
+  // More projects can be added with appropriate categories
 ];
 
 const Projects = () => {
