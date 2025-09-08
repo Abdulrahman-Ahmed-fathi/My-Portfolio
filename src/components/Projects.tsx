@@ -7,7 +7,6 @@ import { ExternalLink } from 'lucide-react';
 
 const PROJECT_CATEGORIES = [
   { key: 'web', label: 'Web' },
-  { key: 'mobile', label: 'Mobile' },
   { key: 'testing', label: 'Software Testing' },
 ];
 
@@ -15,7 +14,7 @@ const projects = [
   {
     title: 'Nursery Portfolio & anagement System',
     category: 'web',
-    image: '/placeholder.svg',
+    image: '/Screenshot-2025-02-01-001250.jpg',
     overview: 'A comprehensive management system for nursery with a Dashboard role-based authentication, enrollment management, and real-time data synchronization.',
     technologies: ['Laravel', 'MySQL', 'Bootstrap', 'PHP', 'JavaScript'],
     demoUrl: '#',
@@ -27,14 +26,6 @@ const projects = [
     overview: 'Send and receive anonymous messages safely. Connect with others through honest, anonymous communication. Share your thoughts, receive feedback, and build meaningful connections without judgment.',
     technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Netlify'],
     demoUrl: 'https://anonmssg.netlify.app/',
-  },
-  {
-    title: 'Mobile Shop App',
-    category: 'mobile',
-    image: '/placeholder.svg',
-    overview: 'A cross-platform mobile app for shopping, built with React Native and integrated with Firebase.',
-    technologies: ['React Native', 'Firebase', 'Redux'],
-    demoUrl: '#',
   },
   {
     title: 'API Testing Automation',
