@@ -14,7 +14,7 @@ const projects = [
   {
     title: 'Nursery Portfolio & anagement System',
     category: 'web',
-    image: '/Screenshot-2025-02-01-001250.jpg',
+    image: '/Nuresryimage.jpg',
     overview: 'A comprehensive management system for nursery with a Dashboard role-based authentication, enrollment management, and real-time data synchronization.',
     technologies: ['Laravel', 'MySQL', 'Bootstrap', 'PHP', 'JavaScript'],
     demoUrl: '#',
@@ -22,7 +22,7 @@ const projects = [
   {
     title: 'AnonMssg',
     category: 'web',
-    image: '/Screenshot 2025-09-08 130406.jpg',
+    image: '/AnonMssgimage.jpg',
     overview: 'Send and receive anonymous messages safely. Connect with others through honest, anonymous communication. Share your thoughts, receive feedback, and build meaningful connections without judgment.',
     technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Netlify'],
     demoUrl: 'https://anonmssg.netlify.app/',
