@@ -31,12 +31,12 @@ const professionalExperiences = [
     ],
     technologies: ['PHP', 'Laravel', 'MySQL', 'REST APIs'],
     subcategory: 'web',
-     image: '/public/PHP Certification.jpg', // Certificate image
+     image: '/PHP Certification.jpg', // Certificate image
   },
   {
     title: 'DEPI - full stack PHP web developer  ',
     company: 'Ministry of Communications',
-    period: '6 monthes - 2024',
+    period: '6 months - 2024',
     description: 'Developed a robust nursery management system with custom dashboards, real-time data sync, and seamless user experiences for admins, parents, and teachers.',
     achievements: [
       'Delivered a full-featured web app that streamlined nursery operations.',
@@ -48,7 +48,7 @@ const professionalExperiences = [
     ],
     technologies: ['Laravel', 'PHP', 'MySQL', 'Bootstrap', 'jQuery'],
     subcategory: 'web',
-    image:'/public/DEPI.jpg', // Certificate image
+    image:'/DEPI.jpg', // Certificate image
   },
   {
     title: 'Software Testing Internship',
@@ -63,7 +63,7 @@ const professionalExperiences = [
     ],
     technologies: ['Java', 'Postman', 'Swagger', 'REST APIs', 'Agile'],
     subcategory: 'testing',
-    image: '/public/Internship Certification.jpg', // Certificate image
+    image: '/Internship Certification.jpg', // Certificate image
   },
   // Add more and assign subcategory as needed
 ];
