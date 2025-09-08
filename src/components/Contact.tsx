@@ -138,6 +138,8 @@ const Contact = () => {
                   <motion.a
                     key={info.label}
                     href={info.href}
+                    target={info.href.startsWith('http') ? '_blank' : undefined}
+                    rel={info.href.startsWith('http') ? 'noopener noreferrer' : undefined}
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
@@ -149,7 +151,7 @@ const Contact = () => {
                     </div>
                     <div className="min-w-0 flex-1">
                       <h4 className="font-semibold text-sm sm:text-base">{info.label}</h4>
-                      <p className="text-muted-foreground text-xs sm:text-sm truncate">{info.value}</p>
+                      <p className="text-muted-foreground text-xs sm:text-sm break-all sm:truncate">{info.value}</p>
                     </div>
                   </motion.a>
                 ))}
@@ -214,6 +216,7 @@ const Contact = () => {
                       <Input
                         id="name"
                         name="name"
+                        autoComplete="name"
                         value={formData.name}
                         onChange={handleInputChange}
                         className="h-11 sm:h-12"
@@ -226,6 +229,7 @@ const Contact = () => {
                         id="email"
                         name="email"
                         type="email"
+                        autoComplete="email"
                         value={formData.email}
                         onChange={handleInputChange}
                         className="h-11 sm:h-12"
@@ -238,6 +242,7 @@ const Contact = () => {
                     <Input
                       id="subject"
                       name="subject"
+                      autoComplete="on"
                       value={formData.subject}
                       onChange={handleInputChange}
                       className="h-11 sm:h-12"
@@ -249,10 +254,11 @@ const Contact = () => {
                     <Textarea
                       id="message"
                       name="message"
+                      autoComplete="on"
                       value={formData.message}
                       onChange={handleInputChange}
                       rows={6}
-                      className="resize-none"
+                      className="resize-y min-h-[160px]"
                       required
                     />
                   </div>
