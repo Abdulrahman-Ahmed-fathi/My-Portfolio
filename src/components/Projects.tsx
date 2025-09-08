@@ -12,14 +12,6 @@ const PROJECT_CATEGORIES = [
 
 const projects = [
   {
-    title: 'Nursery Portfolio & anagement System',
-    category: 'web',
-    image: '/Nuresryimage.jpg',
-    overview: 'A comprehensive management system for nursery with a Dashboard role-based authentication, enrollment management, and real-time data synchronization.',
-    technologies: ['Laravel', 'MySQL', 'Bootstrap', 'PHP', 'JavaScript'],
-    demoUrl: '#',
-  },
-  {
     title: 'AnonMssg',
     category: 'web',
     image: '/AnonMssgimage.jpg',
