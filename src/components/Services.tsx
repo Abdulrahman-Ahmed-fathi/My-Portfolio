@@ -56,11 +56,11 @@ const Services = () => {
           title: 'Technical Services',
           icon: Settings,
           services: [
-            'API integration (Stripe, PayPal, Google Maps)',
-            'CMS customization (WordPress, Strapi)',
-            'Backend development (Laravel, Node.js, Django)',
-            'Database design & optimization (MySQL, MongoDB)',
-            'Performance optimization (speed, lazy loading)'
+            'API integration ',
+            'CMS customization ',
+            'Backend development ',
+            'Database design & optimization ',
+            'Performance optimization '
           ]
         },
         {
@@ -68,7 +68,7 @@ const Services = () => {
           icon: TrendingUp,
           services: [
             'SEO optimization',
-            'Analytics and tracking setup (Google Analytics, Facebook Pixel)',
+            'Analytics and tracking setup ',
             'A/B testing',
             'Chatbot or live chat integrations'
           ]
@@ -79,47 +79,47 @@ const Services = () => {
           services: [
             'Bug fixes',
             'Site updates and security patches',
-            'Hosting setup and deployment (cPanel, Netlify, Vercel)'
+            'Hosting setup and deployment '
           ]
         }
       ]
     },
-    {
-      title: 'Mobile App Development',
-      icon: Smartphone,
-      color: 'from-purple-500 to-pink-500',
-      sections: [
-        {
-          title: 'Full Projects',
-          icon: Zap,
-          services: [
-            'Cross-platform apps using Flutter or React Native',
-            'Native Android (Kotlin/Java) or iOS (Swift) apps',
-            'MVP (Minimum Viable Product) for startups'
-          ]
-        },
-        {
-          title: 'Specific Tasks',
-          icon: Cog,
-          services: [
-            'UI implementation based on Figma/Adobe XD',
-            'Firebase integration (Auth, Firestore, Push Notifications)',
-            'Location services (maps, GPS)',
-            'Payment gateway setup',
-            'Offline data sync & local storage'
-          ]
-        },
-        {
-          title: 'Testing & Deployment',
-          icon: TestTube,
-          services: [
-            'Bug fixing and app optimization',
-            'Publishing apps to App Store and Play Store',
-            'App maintenance and version upgrades'
-          ]
-        }
-      ]
-    },
+    // {
+    //   title: 'Mobile App Development',
+    //   icon: Smartphone,
+    //   color: 'from-purple-500 to-pink-500',
+    //   sections: [
+    //     {
+    //       title: 'Full Projects',
+    //       icon: Zap,
+    //       services: [
+    //         'Cross-platform apps using Flutter or React Native',
+    //         'Native Android (Kotlin/Java) or iOS (Swift) apps',
+    //         'MVP (Minimum Viable Product) for startups'
+    //       ]
+    //     },
+    //     {
+    //       title: 'Specific Tasks',
+    //       icon: Cog,
+    //       services: [
+    //         'UI implementation based on Figma/Adobe XD',
+    //         'Firebase integration (Auth, Firestore, Push Notifications)',
+    //         'Location services (maps, GPS)',
+    //         'Payment gateway setup',
+    //         'Offline data sync & local storage'
+    //       ]
+    //     },
+    //     {
+    //       title: 'Testing & Deployment',
+    //       icon: TestTube,
+    //       services: [
+    //         'Bug fixing and app optimization',
+    //         'Publishing apps to App Store and Play Store',
+    //         'App maintenance and version upgrades'
+    //       ]
+    //     }
+    //   ]
+    // },
     {
       title: 'Software Testing',
       icon: Bug,
@@ -166,16 +166,16 @@ const Services = () => {
   ];
 
   const comboServices = [
-    {
-      title: '"Web + SEO" Starter Package',
-      description: 'Complete web development with SEO optimization',
-      features: ['Responsive website', 'SEO setup', 'Analytics integration', '3 months support']
-    },
-    {
-      title: '"Mobile App + Backend API" Development',
-      description: 'Full-stack mobile application development',
-      features: ['Cross-platform app', 'Custom API', 'Database design', 'App store deployment']
-    },
+    // {
+    //   title: '"Web + SEO" Starter Package',
+    //   description: 'Complete web development with SEO optimization',
+    //   features: ['Responsive website', 'SEO setup', 'Analytics integration', '3 months support']
+    // },
+    // {
+    //   title: '"Mobile App + Backend API" Development',
+    //   description: 'Full-stack mobile application development',
+    //   features: ['Cross-platform app', 'Custom API', 'Database design', 'App store deployment']
+    // },
     {
       title: '"Web App + Full QA Testing + Deployment"',
       description: 'Complete development lifecycle management',
